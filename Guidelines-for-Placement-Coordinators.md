@@ -15,10 +15,10 @@ The 'More Details' section can be left blank if those details are available as a
 * **Batch Year:** College pass out year for which the job is eligible. The default value will be populated for the current final year batch. If you select Internship in the previous field, the batch field will automatically be changed to the appropriate value for the third year batch.
 
 * **Job Profile:** Try to fill this field from auto-complete suggestions. If there is no appropriate suggestion, fill the exact job profile as given by the company and it will start showing in auto-suggestions in future.
-Enter the following job profiles in special case :-
-    * **'Multiple':** If company is hiring for more than one profiles. But in this case, you need to list them in the Job Description area.
+Enter the following job profiles in special cases:-
+    * **'Multiple Profiles':** If the company is hiring for more than one profiles. But in this case, you need to list them in the Job Description area.
     * **'Job Profile Attached':** If the exact job profile is not available but some vague description is available. Attach the relevant document sent by the company.
-    * **'Not Available':** Only if there is no information related to the job profiles at all.
+    * **'Profile Not Available':** Only if there is no information related to the job profiles at all.
 
 * **CTC Unit:** Salary can take one of these three units: lacs per annum (_lpa_), per month (_pm_) or per annum (_pa_). Select _pa_ if the company provided annual salary up to the last specific digit (e.g. 617310 _pa_), _lpa_ when the salary is specified up to thousands (e.g. 5.50 _lpa_) and _pm_ when the company is offering internship (e.g. 20000 _pm_).  
 
